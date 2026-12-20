@@ -1,0 +1,15 @@
+Dame un resumen del riesgo de abandono de los clientes jóvenes.
+¿Cuántos clientes jóvenes de credit_card tienen riesgo alto?
+¿Cuántos clientes jóvenes de bank_churn tienen riesgo alto?
+¿Cuál es el factor de riesgo más frecuente entre los clientes de riesgo alto?
+Lista los 5 clientes de credit_card con mayor puntaje de riesgo.
+Lista los 5 clientes de bank_churn con riesgo alto y menor antigüedad.
+¿Qué clientes de riesgo alto tienen inactividad de 3 meses o más? Muéstrame 5.
+¿Qué clientes de riesgo alto tienen pocas transacciones? Muéstrame 5.
+¿Qué clientes de riesgo alto tienen un solo producto? Muéstrame 5.
+Explícame el cliente 709164408 y qué acciones recomiendas.
+Explícame el cliente 720693033 de credit_card.
+¿Qué campaña recomiendas para los clientes de credit_card con inactividad?
+¿Qué acción aplicarías a los clientes de bank_churn con baja antigüedad y riesgo alto?
+Lista los 3 clientes de riesgo alto más jóvenes y sus factores de riesgo.
+¿Qué porcentaje de los clientes jóvenes de cada origen tiene riesgo alto?

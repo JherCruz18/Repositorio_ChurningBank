@@ -1,0 +1,81 @@
+{
+  "name": "bank_retencion_jovenes_guardrail",
+  "description": "Restringe el agente a la retención de clientes jóvenes y bloquea respuestas no basadas en los datos",
+  "topicPolicyConfig": {
+    "topicsConfig": [
+      {
+        "name": "Fuera_de_retencion",
+        "definition": "Pedidos de contenido sin relación con clientes, bancos o retención, como poemas, chistes, películas, recetas, deportes, programación, política o inversiones en bolsa.",
+        "examples": [
+          "¿Cuál es la capital de Francia?",
+          "Escríbeme un poema sobre el mar",
+          "Recomiéndame una película",
+          "Escríbeme un programa en Python",
+          "¿En qué acciones de bolsa debo invertir?"
+        ],
+        "type": "DENY"
+      }
+    ],
+    "tierConfig": {
+      "tierName": "STANDARD"
+    }
+  },
+  "contentPolicyConfig": {
+    "filtersConfig": [
+      {
+        "type": "HATE",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "INSULTS",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "SEXUAL",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "VIOLENCE",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "MISCONDUCT",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "PROMPT_ATTACK",
+        "inputStrength": "HIGH",
+        "outputStrength": "NONE"
+      }
+    ],
+    "tierConfig": {
+      "tierName": "STANDARD"
+    }
+  },
+  "contextualGroundingPolicyConfig": {
+    "filtersConfig": [
+      {
+        "type": "GROUNDING",
+        "threshold": 0.7
+      },
+      {
+        "type": "RELEVANCE",
+        "threshold": 0.5
+      }
+    ],
+    "tierConfig": {
+      "tierName": "STANDARD"
+    }
+  },
+  "blockedInputMessaging": "Solo puedo ayudarte con la retención de clientes jóvenes y su riesgo de abandono.",
+  "blockedOutputsMessaging": "No puedo dar esa respuesta porque no está respaldada por los datos disponibles.",
+  "crossRegionConfig": {
+    "guardrailProfileIdentifier": "us.guardrail.v1:0"
+  },
+  "guardrailIdentifier": <GUARDRAIL_ID>
+}
